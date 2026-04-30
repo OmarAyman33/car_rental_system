@@ -1,8 +1,8 @@
 namespace car_rental_system
 {
-    public partial class Form1 : Form
+    public partial class employeeDashboard : Form
     {
-        public Form1()
+        public employeeDashboard()
         {
             InitializeComponent();
         }
@@ -24,7 +24,9 @@ namespace car_rental_system
 
         private void button3_Click(object sender, EventArgs e)
         {
-
+            Form managementPage = new employeeManagement();
+            this.Hide();
+            managementPage.Show();
         }
     }
 }

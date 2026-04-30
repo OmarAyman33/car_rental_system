@@ -1,6 +1,6 @@
 ﻿namespace car_rental_system
 {
-    partial class Form1
+    partial class employeeDashboard
     {
         /// <summary>
         ///  Required designer variable.
@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             panel1 = new Panel();
             pictureBox3 = new PictureBox();
             pictureBox2 = new PictureBox();
@@ -51,7 +50,6 @@
             pictureBox6 = new PictureBox();
             pictureBox7 = new PictureBox();
             button3 = new Button();
-            label12 = new Label();
             label13 = new Label();
             label14 = new Label();
             label15 = new Label();
@@ -82,7 +80,7 @@
             // 
             // pictureBox3
             // 
-            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Image = ImageAssets.Load("icons8-worker-100.png");
             pictureBox3.Location = new Point(814, 20);
             pictureBox3.Name = "pictureBox3";
             pictureBox3.Size = new Size(76, 58);
@@ -92,7 +90,7 @@
             // 
             // pictureBox2
             // 
-            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Image = ImageAssets.Load("icons8-rhombus-100.png");
             pictureBox2.Location = new Point(644, 56);
             pictureBox2.Name = "pictureBox2";
             pictureBox2.Size = new Size(19, 22);
@@ -148,7 +146,7 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Image = ImageAssets.Load("car-logo2.png");
             pictureBox1.Location = new Point(25, 12);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(97, 63);
@@ -241,7 +239,7 @@
             // 
             // pictureBox4
             // 
-            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
+            pictureBox4.Image = ImageAssets.Load("icons8-car-search.png");
             pictureBox4.Location = new Point(34, 252);
             pictureBox4.Name = "pictureBox4";
             pictureBox4.Size = new Size(69, 56);
@@ -251,7 +249,7 @@
             // 
             // pictureBox5
             // 
-            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Image = ImageAssets.Load("icons8-calendar-48.png");
             pictureBox5.Location = new Point(34, 321);
             pictureBox5.Name = "pictureBox5";
             pictureBox5.Size = new Size(69, 61);
@@ -285,7 +283,7 @@
             // 
             // pictureBox6
             // 
-            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
+            pictureBox6.Image = ImageAssets.Load("icons8-rhombus-100.png");
             pictureBox6.Location = new Point(377, 402);
             pictureBox6.Name = "pictureBox6";
             pictureBox6.Size = new Size(19, 22);
@@ -295,7 +293,7 @@
             // 
             // pictureBox7
             // 
-            pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
+            pictureBox7.Image = ImageAssets.Load("icons8-business-group-80.png");
             pictureBox7.Location = new Point(33, 433);
             pictureBox7.Name = "pictureBox7";
             pictureBox7.Size = new Size(69, 62);
@@ -316,18 +314,6 @@
             button3.TextAlign = ContentAlignment.TopLeft;
             button3.UseVisualStyleBackColor = true;
             button3.Click += button3_Click;
-            // 
-            // label12
-            // 
-            label12.AutoSize = true;
-            label12.BackColor = Color.Transparent;
-            label12.Font = new Font("Arial", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label12.ForeColor = Color.FromArgb(179, 187, 204);
-            label12.Location = new Point(541, 156);
-            label12.Name = "label12";
-            label12.Size = new Size(199, 21);
-            label12.TabIndex = 17;
-            label12.Text = "Thursday, April 30 2026";
             // 
             // label13
             // 
@@ -365,7 +351,7 @@
             label15.TabIndex = 20;
             label15.Text = "View and manage Sub-Employees";
             // 
-            // Form1
+            // employeeDashboard
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -374,7 +360,6 @@
             Controls.Add(label15);
             Controls.Add(label14);
             Controls.Add(label13);
-            Controls.Add(label12);
             Controls.Add(pictureBox7);
             Controls.Add(button3);
             Controls.Add(pictureBox6);
@@ -392,7 +377,7 @@
             Controls.Add(panel1);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
-            Name = "Form1";
+            Name = "employeeDashboard";
             Text = "Form1";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
@@ -431,7 +416,6 @@
         private PictureBox pictureBox6;
         private PictureBox pictureBox7;
         private Button button3;
-        private Label label12;
         private Label label13;
         private Label label14;
         private Label label15;
